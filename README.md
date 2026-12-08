@@ -24,22 +24,23 @@ My technical work includes **Python, JavaScript, TypeScript, React, HTML/CSS, AP
 
 ## Selected projects
 
-### Market Intel
+### [Market Intel](https://github.com/dgamketelaars-star/crypto-market-intel)
 Crypto market-intelligence platform combining live market data, multiple independent analysis systems and LLM-based analysis.
 
-### HackMyStudy
+### [HackMyStudy](https://github.com/dgamketelaars-star/HackMyStudy)
 AI-powered learning platform combining a Python content pipeline, LLM transformation, personalized learning and a web application.
 
-### NoteHub
+### [NoteHub](https://github.com/dgamketelaars-star/NoteHub)
 Local-first React/TypeScript PWA with IndexedDB storage, offline support and natural-language date parsing.
+[Live demo](https://dgamketelaars-star.github.io/NoteHub/)
 
-### Family Quest
+### [Family Quest](https://github.com/dgamketelaars-star/family-quest)
 Real-time gamification web application using Supabase, Firebase Cloud Messaging and PWA technology.
 
-### 2D Avatar Video Generator
+### [2D Avatar Video Generator](https://github.com/dgamketelaars-star/2D-Avatar-Generator)
 Computer-vision pipeline using MediaPipe, PyTorch, THA4, OpenCV and FFmpeg to transfer facial movement from video to a 2D character.
 
-### Face-to-Character POC
+### [Face-to-Character POC](https://github.com/dgamketelaars-star/poc-face-to-2d-character)
 Proof of concept for zero-shot facial-motion transfer to 2D characters using MediaPipe and THA4.
 
 ## Education & Professional Development
